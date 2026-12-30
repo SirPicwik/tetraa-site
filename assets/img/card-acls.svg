@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-label="ACLS">
+  <defs>
+    <linearGradient id="g_AHA_•_QUÉBEC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="260" fill="url(#g_AHA_•_QUÉBEC)"/>
+  <circle cx="520" cy="40" r="95" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="80" cy="240" r="105" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="36" y="34" width="170" height="30" rx="15" fill="#ffffff" fill-opacity="0.18"/>
+  <text x="121" y="54" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">AHA • QUÉBEC</text>
+  <g transform="translate(430,86)">
+    <circle cx="56" cy="56" r="56" fill="#ffffff" fill-opacity="0.15"/>
+    <path d="M18 58 L38 58 L46 42 L56 76 L68 30 L78 66 L86 58 L98 58" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="36" y="136" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="800">ACLS</text>
+  <text x="36" y="172" fill="#e0f2fe" font-family="sans-serif" font-size="18" font-weight="600">Urgences cardiovasculaires • 2025</text>
+  <text x="36" y="218" fill="#bae6fd" font-family="sans-serif" font-size="13">[Visuel V1 — Remplaçable par photo terrain]</text>
+</svg>
